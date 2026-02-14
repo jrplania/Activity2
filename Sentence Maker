@@ -1,0 +1,23 @@
+let adjective = "quick";
+let noun = "fox";
+let verb = "jumps";
+let place = "forest";
+let adjective2 = "brown";
+let noun2 = "dog";
+
+
+let firstStory = `Once upon a time, there was a ${adjective} ${noun} who loved to eat ${noun2}. The ${noun} lived in a ${place} and had ${adjective2} nostrils that blew fire when it was ${verb}.`;
+
+console.log(`First Story: ${firstStory}`);
+
+
+adjective = "lazy";
+noun = "dog";
+verb = "sleeps";
+place = "park";
+adjective2 = "happy";
+noun2 = "cat";
+
+let secondStory = `Once upon a time, there was a ${adjective} ${noun} who loved to eat ${noun2}. The ${noun} lived in a ${place} and had ${adjective2} nostrils that blew fire when it was ${verb}.`;
+
+console.log(`Second Story: ${secondStory}`);
